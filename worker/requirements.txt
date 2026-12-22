@@ -23,7 +23,7 @@ postgrest==0.18.0
 # PDF parsing
 pdfplumber==0.11.4
 marker-pdf==0.3.10
-unstructured[pdf]==0.16.11
+unstructured[pdf]==0.24.1
 pypdf==5.1.0
 
 # Text processing
